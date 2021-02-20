@@ -14,3 +14,4 @@ Posteriormente se mostrara una ventana en donde se encontrara el árbol graficad
 
 Para salir del programa se debe presionar el botón salir, y se mostrara un mensaje antes de finalizar el programa:
 
+![3](https://user-images.githubusercontent.com/55126792/108606966-2266bb00-7383-11eb-9dbb-79e611dd6cd4.PNG)

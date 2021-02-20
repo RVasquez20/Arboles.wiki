@@ -6,3 +6,11 @@ Se abrirá una ventana como la siguiente pidiendo que ingrese la Representación
 
 Se debe ingresar una Representación de Lista de un Árbol y posteriormente Seleccionar Aceptar:
 
+![Captura](https://user-images.githubusercontent.com/55126792/108606870-702ef380-7382-11eb-9a2f-d7a54c7077bf.PNG)
+
+Posteriormente se mostrara una ventana en donde se encontrara el árbol graficado a partir de la lista, así como la lista que se ingreso:
+
+![Captura](https://user-images.githubusercontent.com/55126792/108606870-702ef380-7382-11eb-9a2f-d7a54c7077bf.PNG)
+
+Para salir del programa se debe presionar el botón salir, y se mostrara un mensaje antes de finalizar el programa:
+
